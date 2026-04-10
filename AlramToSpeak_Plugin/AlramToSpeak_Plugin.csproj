@@ -116,7 +116,7 @@
     <Compile Include="Admin\AlramToSpeak_PluginUserControl.Designer.cs">
       <DependentUpon>AlramToSpeak_PluginUserControl.cs</DependentUpon>
     </Compile>
-    <Compile Include="Background\AlramToSpeak_PluginBackgroundPlugin.cs" />
+    <Compile Include="Client\AlramToSpeak_PluginBackgroundPlugin.cs" />
     <Compile Include="Models\AlarmEvent.cs" />
     <Compile Include="Models\AlarmResult.cs" />
     <Compile Include="Client\AlramToSpeak_PluginPropertiesWpfUserControl.xaml.cs">
@@ -217,6 +217,9 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="skill.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Background\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
