@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>9.0.30729</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{AD8FEDC8-C74F-4496-8894-64BFDE892E3A}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>AlramToSpeak_Plugin</RootNamespace>
+    <AssemblyName>AlramToSpeak_Plugin</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <DebugSymbols>true</DebugSymbols>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <DebugType>full</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <Optimize>true</Optimize>
+    <DebugType>pdbonly</DebugType>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>7.3</LangVersion>
+    <ErrorReport>prompt</ErrorReport>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.Core">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <RequiredTargetFramework>3.5</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml" />
+    <Reference Include="VideoOS.Platform">
+      <HintPath>$(USERPROFILE)\.nuget\packages\milestonesystems.videoos.platform\25.3.2\lib\net47\VideoOS.Platform.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Admin\AlramToSpeak_PluginAddUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\AlramToSpeak_PluginAddUserControl.Designer.cs">
+      <DependentUpon>AlramToSpeak_PluginAddUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AlramToSpeak_PluginHelpPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\AlramToSpeak_PluginHelpPage.Designer.cs">
+      <DependentUpon>AlramToSpeak_PluginHelpPage.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AlramToSpeak_PluginItemManager.cs" />
+    <Compile Include="Admin\AlramToSpeak_PluginTabPlugin.cs" />
+    <Compile Include="Admin\AlramToSpeak_PluginTabUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\AlramToSpeak_PluginTabUserControl.Designer.cs">
+      <DependentUpon>AlramToSpeak_PluginTabUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AlramToSpeak_PluginToolsOptionDialogPlugin.cs" />
+    <Compile Include="Admin\AlramToSpeak_PluginToolsOptionDialogUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\AlramToSpeak_PluginToolsOptionDialogUserControl.designer.cs">
+      <DependentUpon>AlramToSpeak_PluginToolsOptionDialogUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Admin\AlramToSpeak_PluginUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Admin\AlramToSpeak_PluginUserControl.Designer.cs">
+      <DependentUpon>AlramToSpeak_PluginUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Background\AlramToSpeak_PluginBackgroundPlugin.cs" />
+    <Compile Include="Models\AlarmEvent.cs" />
+    <Compile Include="Models\AlarmResult.cs" />
+    <Compile Include="Client\AlramToSpeak_PluginPropertiesWpfUserControl.xaml.cs">
+      <DependentUpon>AlramToSpeak_PluginPropertiesWpfUserControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Client\AlramToSpeak_PluginSettingsPanelPlugin.cs" />
+    <Compile Include="Client\AlramToSpeak_PluginSettingsPanelControl.xaml.cs">
+      <DependentUpon>AlramToSpeak_PluginSettingsPanelControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Client\AlramToSpeak_PluginSidePanelPlugin.cs" />
+    <Compile Include="Client\AlramToSpeak_PluginSidePanelWpfUserControl.xaml.cs">
+      <DependentUpon>AlramToSpeak_PluginSidePanelWpfUserControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Client\AlramToSpeak_PluginViewItemPlugin.cs" />
+    <Compile Include="Client\AlramToSpeak_PluginViewItemManager.cs" />
+    <Compile Include="Client\AlramToSpeak_PluginViewItemToolbarPlugin.cs" />
+    <Compile Include="Client\AlramToSpeak_PluginViewItemWpfUserControl.xaml.cs">
+      <DependentUpon>AlramToSpeak_PluginViewItemWpfUserControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Client\AlramToSpeak_PluginClientAction.cs" />
+    <Compile Include="Client\AlramToSpeak_PluginViewLayout.cs" />
+    <Compile Include="Client\AlramToSpeak_PluginWorkSpacePlugin.cs" />
+    <Compile Include="Client\AlramToSpeak_PluginWorkSpaceToolbarPlugin.cs" />
+    <Compile Include="Client\AlramToSpeak_PluginWorkSpaceViewItemManager.cs" />
+    <Compile Include="Client\AlramToSpeak_PluginWorkSpaceViewItemPlugin.cs" />
+    <Compile Include="Client\AlramToSpeak_PluginWorkSpaceViewItemWpfUserControl.xaml.cs">
+      <DependentUpon>AlramToSpeak_PluginWorkSpaceViewItemWpfUserControl.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Services\AlarmProcessor.cs" />
+    <Compile Include="Services\AlarmRuleEngine.cs" />
+    <Compile Include="Services\DemoAlarmFactory.cs" />
+    <Compile Include="Services\FakeLLMService.cs" />
+    <Compile Include="Services\ILLMService.cs" />
+    <Compile Include="Services\LlmServiceFactory.cs" />
+    <Compile Include="Services\OpenAiLlmService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="AlramToSpeak_PluginDefinition.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Admin\AlramToSpeak_PluginAddUserControl.resx">
+      <DependentUpon>AlramToSpeak_PluginAddUserControl.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Admin\AlramToSpeak_PluginTabUserControl.resx">
+      <DependentUpon>AlramToSpeak_PluginTabUserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AlramToSpeak_PluginToolsOptionDialogUserControl.resx">
+      <DependentUpon>AlramToSpeak_PluginToolsOptionDialogUserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\Server.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Admin\AlramToSpeak_PluginHelpPage.resx">
+      <DependentUpon>AlramToSpeak_PluginHelpPage.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Admin\AlramToSpeak_PluginUserControl.resx">
+      <DependentUpon>AlramToSpeak_PluginUserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="plugin.def">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <Resource Include="Resources\DummyItem.png" />
+    <Resource Include="Resources\WorkSpaceIcon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Page Include="Client\AlramToSpeak_PluginPropertiesWpfUserControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Client\AlramToSpeak_PluginSettingsPanelControl.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Page Include="Client\AlramToSpeak_PluginSidePanelWpfUserControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Client\AlramToSpeak_PluginViewItemWpfUserControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Client\AlramToSpeak_PluginWorkSpaceViewItemWpfUserControl.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="skill.md" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  <PropertyGroup>
+    <PostBuildEvent>
+    </PostBuildEvent>
+  </PropertyGroup>
+</Project>

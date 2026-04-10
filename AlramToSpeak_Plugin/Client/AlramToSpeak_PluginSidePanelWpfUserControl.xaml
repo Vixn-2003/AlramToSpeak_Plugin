@@ -1,0 +1,53 @@
+<platformclient:SidePanelWpfUserControl x:Class="AlramToSpeak_Plugin.Client.AlramToSpeak_PluginSidePanelWpfUserControl"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:platformclient="clr-namespace:VideoOS.Platform.Client;assembly=VideoOS.Platform"
+             mc:Ignorable="d"
+             MinHeight="420" MinWidth="248">
+    <Grid Margin="8">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0"
+                   Text="Alarm to Speech Demo"
+                   FontSize="16"
+                   FontWeight="Bold"
+                   Margin="0,0,0,8" />
+
+        <StackPanel Grid.Row="1">
+            <TextBlock Text="Raw alarm text" Margin="0,0,0,4" />
+            <TextBox x:Name="RawAlarmTextBox"
+                     Height="60"
+                     TextWrapping="Wrap"
+                     AcceptsReturn="True"
+                     VerticalScrollBarVisibility="Auto"
+                     Text="Rule 45 triggered CAM-8" />
+            <TextBlock Text="RuleId" Margin="0,8,0,4" />
+            <TextBox x:Name="RuleIdTextBox" Text="45" />
+            <TextBlock Text="Camera name" Margin="0,8,0,4" />
+            <TextBox x:Name="CameraNameTextBox" Text="CAM-8" />
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,10,0,10">
+            <Button x:Name="ConvertButton"
+                    Content="Convert"
+                    Width="90"
+                    Margin="0,0,8,0"
+                    Click="ConvertButton_Click" />
+            <Button x:Name="LoadDemoButton"
+                    Content="Load Demo"
+                    Width="90"
+                    Click="LoadDemoButton_Click" />
+        </StackPanel>
+
+        <ListBox Grid.Row="3"
+                 x:Name="ResultsListBox"
+                 HorizontalContentAlignment="Stretch" />
+    </Grid>
+</platformclient:SidePanelWpfUserControl>
