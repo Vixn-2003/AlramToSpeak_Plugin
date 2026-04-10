@@ -19,7 +19,7 @@ namespace AlramToSpeak_Plugin.Client
 
         public override void Init()
         {
-            LoadDemoResults();
+            ResultsListBox.Items.Clear();
         }
 
         public override void Close()
@@ -64,7 +64,14 @@ namespace AlramToSpeak_Plugin.Client
             ResultsListBox.Items.Clear();
             foreach (AlarmEvent alarmEvent in demoAlarms)
             {
-                ResultsListBox.Items.Add(_alarmProcessor.Process(alarmEvent));
+                try
+                {
+                    ResultsListBox.Items.Add(_alarmProcessor.Process(alarmEvent));
+                }
+                catch (Exception ex)
+                {
+                    ResultsListBox.Items.Add("Load demo failed: " + ex.Message);
+                }
             }
         }
     }

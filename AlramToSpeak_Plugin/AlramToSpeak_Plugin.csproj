@@ -78,7 +78,7 @@
     <Reference Include="System.Xml" />
     <Reference Include="VideoOS.Platform">
       <HintPath>$(USERPROFILE)\.nuget\packages\milestonesystems.videoos.platform\25.3.2\lib\net47\VideoOS.Platform.dll</HintPath>
-      <Private>True</Private>
+      <Private>False</Private>
     </Reference>
     <Reference Include="WindowsBase" />
   </ItemGroup>
